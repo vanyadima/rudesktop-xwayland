@@ -84,8 +84,8 @@ flowchart LR
 **1.** Клонируйте репозиторий:
  
 ```bash
-git clone https://github.com/USERNAME/rudesktop-xwayland-setup.git
-cd rudesktop-xwayland-setup
+git clone https://github.com/vanyadima/rudesktop-xwayland.git
+cd rudesktop-xwayland
 ```
  
 **2.** Сделайте скрипт исполняемым:
